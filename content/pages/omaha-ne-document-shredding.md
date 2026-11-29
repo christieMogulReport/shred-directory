@@ -65,6 +65,6 @@ The City of Omaha does **not** want shredded paper loose or bagged in your green
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading south? See [document shredding in Kansas City](/kansas-city-document-shredding/) and [Wichita, KS](/wichita-ks-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading south? See [document shredding in Kansas City](/kansas-city-document-shredding/) and [Wichita, KS](/wichita-ks-document-shredding/). Heading west? See [document shredding in Denver, CO](/denver-co-document-shredding/).
 
 *Last checked November 27, 2026. Hours, prices, and event dates change. Please call before you go.*
