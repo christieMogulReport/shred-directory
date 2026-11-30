@@ -42,7 +42,7 @@ To find one, search for your city plus "shred day" or "shredding event," check y
 
 Some shipping and office stores will take paper any day they are open. For example, The UPS Store location pages say they work with Iron Mountain: you weigh your documents, pay a per-pound price, and put them in a locked container ([The UPS Store, Tulsa, OK](https://locations.theupsstore.com/ok/tulsa/10026-a-s-mingo-road/shredding/)). FedEx Office says it offers in-store shredding at select locations, so call your store first.
 
-Two things people are sometimes surprised by: the shredding usually happens later, not while you watch, and drop-off locations generally can't give you a certificate of destruction. Shred Nations says this on its Tulsa page, and advises mobile or offsite shredding if you need a witnessed shred or a certificate ([Shred Nations Tulsa](https://www.shrednations.com/tulsa/)). The same page says drop-off works best under about 3 boxes (roughly 90 pounds); above that, mobile or offsite service is usually cheaper. Prices vary by store.
+Two things people are sometimes surprised by: the shredding usually happens later, not while you watch, and drop-off locations generally can't give you a certificate of destruction. Shred Nations says this on its Tulsa page, and advises mobile or offsite shredding if you need a witnessed shred or a certificate ([Shred Nations Tulsa](https://www.shrednations.com/tulsa/)). The same page says drop-off works best under about 3 boxes (roughly 90 pounds); above that, mobile or offsite service is usually cheaper. Prices vary by store; see our [store-by-store shredding price comparison](/shredding-cost-ups-fedex-staples-office-depot/) for UPS Store, FedEx Office, Staples, and Office Depot.
 
 ## 3. A home shredder
 
