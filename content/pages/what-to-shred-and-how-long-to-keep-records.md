@@ -50,3 +50,5 @@ The same office suggests destroying papers that carry account numbers, birth dat
 ## Ready to shred?
 
 See [how to shred documents for free](/how-to-shred-documents-for-free/) for the options.
+
+Sorting a relative's papers after they die? See [shredding a loved one's papers after a death](/shredding-documents-after-a-death/) for what to keep for the estate first.
