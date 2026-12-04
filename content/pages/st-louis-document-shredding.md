@@ -86,6 +86,6 @@ Free events usually cap the number of boxes per car, run for just a few hours, a
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading west? See [document shredding in Kansas City](/kansas-city-document-shredding/), [Wichita, KS](/wichita-ks-document-shredding/), [Tulsa](/tulsa-ok-document-shredding/), and [Oklahoma City](/oklahoma-city-ok-document-shredding/). Heading south? See [document shredding in Memphis, TN](/memphis-tn-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading west? See [document shredding in Kansas City](/kansas-city-document-shredding/), [Wichita, KS](/wichita-ks-document-shredding/), [Tulsa](/tulsa-ok-document-shredding/), and [Oklahoma City](/oklahoma-city-ok-document-shredding/). Heading south? See [document shredding in Memphis, TN](/memphis-tn-document-shredding/) and [Nashville, TN](/nashville-tn-document-shredding/).
 
 *Last checked November 21, 2026. Hours, prices, and event dates change. Please call before you go.*

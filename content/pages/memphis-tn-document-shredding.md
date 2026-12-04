@@ -76,6 +76,6 @@ The City of Memphis "Recycle Right" flyer says office paper and junk mail go in 
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading north or west? See [document shredding in St. Louis](/st-louis-document-shredding/), [Dallas-Fort Worth](/dallas-fort-worth-document-shredding/), and [Oklahoma City](/oklahoma-city-ok-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading east? See [document shredding in Nashville](/nashville-tn-document-shredding/). Heading north or west? See [document shredding in St. Louis](/st-louis-document-shredding/), [Dallas-Fort Worth](/dallas-fort-worth-document-shredding/), and [Oklahoma City](/oklahoma-city-ok-document-shredding/).
 
 *Last checked December 2, 2026. Hours, prices, and event dates change. Please call before you go.*
