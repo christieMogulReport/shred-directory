@@ -85,6 +85,6 @@ The City is blunt about it: "Shredded paper is NOT recyclable here. Compost it o
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading south? See [document shredding in Louisville, KY](/louisville-ky-document-shredding/), [Nashville, TN](/nashville-tn-document-shredding/), and [St. Louis](/st-louis-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading south? See [document shredding in Louisville, KY](/louisville-ky-document-shredding/), [Nashville, TN](/nashville-tn-document-shredding/), and [St. Louis](/st-louis-document-shredding/). Heading east? See [document shredding in Cincinnati, OH](/cincinnati-oh-document-shredding/).
 
 *Last checked December 5, 2026. Hours, prices, and event dates change. Please call before you go.*
