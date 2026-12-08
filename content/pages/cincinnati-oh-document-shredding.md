@@ -85,6 +85,6 @@ The City of Cincinnati says to put recyclables in the cart loose, never in plast
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west or south? See [document shredding in Indianapolis, IN](/indianapolis-in-document-shredding/) and [Louisville, KY](/louisville-ky-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west or south? See [document shredding in Indianapolis, IN](/indianapolis-in-document-shredding/) and [Louisville, KY](/louisville-ky-document-shredding/). Heading northeast? See [document shredding in Columbus, OH](/columbus-oh-document-shredding/).
 
 *Last checked December 6, 2026. Hours, prices, and event dates change. Please call before you go.*
