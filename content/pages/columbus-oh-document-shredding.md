@@ -73,6 +73,6 @@ The City of Columbus says plastic bags don't go in the blue recycling cart ([Col
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading southwest? See [document shredding in Cincinnati, OH](/cincinnati-oh-document-shredding/). Heading west? See [Indianapolis, IN](/indianapolis-in-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading southwest? See [document shredding in Cincinnati, OH](/cincinnati-oh-document-shredding/). Heading west? See [Dayton, OH](/dayton-oh-document-shredding/) and [Indianapolis, IN](/indianapolis-in-document-shredding/).
 
 *Last checked December 7, 2026. Hours, prices, and event dates change. Please call before you go.*

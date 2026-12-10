@@ -1,18 +1,18 @@
 ---
 title: "Document shredding in Dallas-Fort Worth"
 slug: dallas-fort-worth-document-shredding
-description: "Where to get paper shredded in Dallas, Fort Worth, and the suburbs: Fort Worth's free everyday shred carts for residents, a free DFW-wide shred day on Dec 5, 2026, $10-a-box drop-off in Coppell, and per-pound shredding at UPS Store and FedEx Office. Call ahead to confirm."
-last_updated: 2026-11-22
+description: "Where to get paper shredded in Dallas, Fort Worth, and the suburbs: Fort Worth's free everyday shred carts for residents, the past DFW Recycles Day (Dec 5, 2026), $10-a-box drop-off in Coppell, and per-pound shredding at UPS Store and FedEx Office. Call ahead to confirm."
+last_updated: 2026-12-09
 draft: false
 listings:
   - name: City of Fort Worth free shred carts at four Drop-Off Stations
     url: https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/shredday
     summary: "Free for Fort Worth residents: up to three boxes per visit, boxes no heavier than 40 lb. Locations: 2400 Brennan Ave, 5150 Martin Luther King Fwy, 6260 Old Hemphill Rd, and 301 Hillshire Dr. Bring a recent Fort Worth water bill or a driver's license with a Fort Worth address; you need an active city sanitation account. Hours Tue-Fri 8-5, Sat 8-noon, closed Sun-Mon and city holidays, including Thanksgiving and the Friday after. The city's two pages disagree on the longer limit (six boxes every 30 days vs. every 3 months), so call 311 at (817) 392-1234 to confirm."
     category: Free drop-off (residents only)
-  - name: DFW Recycles Day, 505 Airline Dr, Coppell (Sat Dec 5, 2026)
+  - name: DFW Recycles Day, 505 Airline Dr, Coppell (Sat Dec 5, 2026, past)
     url: https://www.mobileshredit.com/community-event/dfw-recycles-day-free-paper-shredding-in-dfw-2026/
-    summary: "Upcoming: Saturday, December 5, 2026, 9 AM-noon, free paper shredding and electronics recycling for all DFW residents, hosted by Mobile Shred It and United Electronic Recycling. Event page limit: two banker boxes or one tall kitchen trash bag per vehicle; you can reserve a 15-minute drop-off slot. No binders, hanging folders, large binder clips, or plastic bags. Registration isn't required but is encouraged (unitedelectronicrecycling.com)."
-    category: Free event (upcoming)
+    summary: "Past: Saturday, December 5, 2026, 9 AM-noon, free paper shredding and electronics recycling for all DFW residents, hosted by Mobile Shred It and United Electronic Recycling. Event page limit was two banker boxes or one tall kitchen trash bag per vehicle, with 15-minute drop-off slots. Watch for the next one. No binders, hanging folders, large binder clips, or plastic bags were allowed. Registration wasn't required but was encouraged (unitedelectronicrecycling.com)."
+    category: Free event (past)
   - name: Mobile Shred It drop-off, 505 Airline Dr, Coppell
     url: https://www.mobileshredit.com/free-shredding-for-dfw-residents/
     summary: "Outside of free days, Mobile Shred It says it typically charges $10 per banker box. Listed drop-off hours Mon-Fri 8 AM-4:30 PM except holidays; phone (214) 337-3227. Call to confirm the price before you go."
@@ -55,7 +55,7 @@ listings:
     category: Free event (past)
 ---
 
-Dallas-Fort Worth is big enough that your best option depends on which city you live in. Fort Worth residents can shred for free nearly any day. Everyone else in the metroplex has a free shred day coming up on December 5, a $10-a-box drop-off in Coppell, and per-pound shredding at UPS Store and FedEx Office.
+Dallas-Fort Worth is big enough that your best option depends on which city you live in. Fort Worth residents can shred for free nearly any day. The free DFW-wide shred day on December 5, 2026 is over. Everyone else in the metroplex has a $10-a-box drop-off in Coppell, per-pound shredding at UPS Store and FedEx Office, and drive-through shred events with the City of Plano still to come in December 2026 and January 2027.
 
 ## If you live in Fort Worth: free shredding most days
 
@@ -63,11 +63,11 @@ The City of Fort Worth has secure shred carts at all four of its Drop-Off Statio
 
 The stations are open Tuesday to Friday 8 a.m. to 5 p.m. and Saturday 8 a.m. to noon. They are closed Sunday, Monday, and city holidays, **including Thanksgiving (Nov 26) and the Friday after (Nov 27)** ([Drop-Off Stations](https://www.fortworthtexas.gov/departments/environmental-services/solidwaste/dropoff)). One city page says the limit is six boxes every 30 days and the other says six every 3 months, so call 311 at (817) 392-1234 if you have a lot.
 
-## Free for anyone in DFW: Saturday, December 5, 2026
+## Free for anyone in DFW: DFW Recycles Day, Saturday, December 5, 2026 (past)
 
-Mobile Shred It and United Electronic Recycling are holding **DFW Recycles Day** at 505 Airline Dr in Coppell from 9 a.m. to noon. Shredding is free for all DFW residents, so you don't need to live in Coppell. The event page caps paper at **two banker boxes or one tall kitchen trash bag per vehicle**. You stay in your car, and you can pick a 15-minute drop-off slot. Remove large binder clips, binders, coil binding, hanging folders, plastic bags, and magnets. Staples, paper clips, rubber bands, and file folders are fine ([Mobile Shred It event page](https://www.mobileshredit.com/community-event/dfw-recycles-day-free-paper-shredding-in-dfw-2026/), [United Electronic Recycling](https://unitedelectronicrecycling.com/dfw-recycles-day-all-you-need-to-know-2026/)). Mobile Shred It's general page mentions a four-box limit for its free days, but go by the two-box limit on the event page.
+Mobile Shred It and United Electronic Recycling held **DFW Recycles Day** at 505 Airline Dr in Coppell on Saturday, December 5, 2026, from 9 a.m. to noon (**past**). Shredding was free for all DFW residents, so you didn't need to live in Coppell. The event page capped paper at **two banker boxes or one tall kitchen trash bag per vehicle**. It was drive-through, and you could pick a 15-minute drop-off slot. Watch the hosts' pages for the next one. Remove large binder clips, binders, coil binding, hanging folders, plastic bags, and magnets. Staples, paper clips, rubber bands, and file folders are fine ([Mobile Shred It event page](https://www.mobileshredit.com/community-event/dfw-recycles-day-free-paper-shredding-in-dfw-2026/), [United Electronic Recycling](https://unitedelectronicrecycling.com/dfw-recycles-day-all-you-need-to-know-2026/)). Mobile Shred It's general page mentions a four-box limit for its free days, but go by the two-box limit on the event page.
 
-If you miss it, the same company runs drive-through shred events with the City of Plano that are open to everyone, at **$10 per banker box, cash or check only**. The next one is Saturday, December 19, 2026, 9 to 11 a.m. at Christ United Methodist Church, 3101 Coit Rd ([event page](https://www.mobileshredit.com/community-event/paper-shredding-near-plano-tx-12-19-26/)). United Electronic Recycling's calendar also lists paper shredding at St Andrew Methodist, 5801 W Plano Pkwy, on December 12, 2026 and January 9, 2027 ([UER events](https://unitedelectronicrecycling.com/community-events/)).
+The same company runs drive-through shred events with the City of Plano that are open to everyone, at **$10 per banker box, cash or check only**. The next one is Saturday, December 19, 2026, 9 to 11 a.m. at Christ United Methodist Church, 3101 Coit Rd ([event page](https://www.mobileshredit.com/community-event/paper-shredding-near-plano-tx-12-19-26/)). United Electronic Recycling's calendar also lists paper shredding at St Andrew Methodist, 5801 W Plano Pkwy, on December 12, 2026 and January 9, 2027 ([UER events](https://unitedelectronicrecycling.com/community-events/)).
 
 ## When you have a few boxes and need it done now
 
@@ -93,4 +93,4 @@ Free events usually cap the number of boxes per car, run for just a few hours, a
 
 Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading north? See [document shredding in Oklahoma City](/oklahoma-city-ok-document-shredding/), [Tulsa](/tulsa-ok-document-shredding/), [Wichita, KS](/wichita-ks-document-shredding/), [Kansas City](/kansas-city-document-shredding/), and [St. Louis](/st-louis-document-shredding/). Heading east? See [document shredding in Memphis, TN](/memphis-tn-document-shredding/). Heading south? See [document shredding in Austin](/austin-document-shredding/) and [Houston](/houston-document-shredding/).
 
-*Last checked November 22, 2026. Hours, prices, and event dates change. Please call before you go.*
+*Last checked December 9, 2026. Hours, prices, and event dates change. Please call before you go.*
