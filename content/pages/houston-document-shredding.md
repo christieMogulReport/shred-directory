@@ -1,13 +1,13 @@
 ---
 title: "Document shredding in Houston"
 slug: houston-document-shredding
-description: "Where to get paper shredded in Houston and the suburbs: Keep Pearland Beautiful's monthly shred days (next Dec 5, 2026), ECHOS donation shred days, $1-a-pound UPS Store drop-offs, FedEx Office from $1.09 a pound, and Shred-it totes for big clean-outs. Call ahead to confirm."
-last_updated: 2026-11-23
+description: "Where to get paper shredded in Houston and the suburbs: Keep Pearland Beautiful's monthly shred days (next Sat Jan 9, 2027), ECHOS donation shred days, $1-a-pound UPS Store drop-offs, FedEx Office from $1.09 a pound, and Shred-it totes for big clean-outs. Call ahead to confirm."
+last_updated: 2026-12-10
 draft: false
 listings:
-  - name: Keep Pearland Beautiful monthly shred days, 5800 Magnolia Pkwy, Pearland (next Sat Dec 5, 2026)
+  - name: Keep Pearland Beautiful monthly shred days, 5800 Magnolia Pkwy, Pearland (next Sat Jan 9, 2027)
     url: https://pearlandrecycles.com/calendar/
-    summary: "Upcoming: Saturdays Dec 5, 2026, Jan 9, 2027, and Feb 13, 2027, 9 AM-1 PM, at the Stella Roberts Recycling Center, with more dates through July 2027 on the calendar. KPB members get 4 file boxes free per event (memberships from $25 a year). KPB's event listing says non-members pay $5 minimum or $0.30/lb, whichever is higher, so call (281) 489-2795 to confirm the fee. Outdoor events are weather permitting."
+    summary: "Upcoming: Saturdays Jan 9, 2027 and Feb 13, 2027, 9 AM-1 PM, at the Stella Roberts Recycling Center, with more dates through July 2027 on the calendar. KPB members get 4 file boxes free per event (memberships from $25 a year). KPB's event listing says non-members pay $5 minimum or $0.30/lb, whichever is higher, so call (281) 489-2795 to confirm the fee. Outdoor events are weather permitting."
     category: Shred event (upcoming, free for members)
   - name: ECHOS Shred Days, Episcopal Church of the Epiphany, 9600 S Gessner Rd
     url: https://echoshouston.org/shred-days/
@@ -63,7 +63,7 @@ Houston has no city-run shred program, so your options are monthly nonprofit shr
 
 ## Shred days coming up
 
-**Keep Pearland Beautiful** runs a shred event almost every month at the Stella Roberts Recycling Center, 5800 Magnolia Pkwy in Pearland, from 9 a.m. to 1 p.m. The next dates are **Saturday, December 5, 2026**, January 9, 2027, and February 13, 2027 ([KPB events calendar](https://pearlandrecycles.com/calendar/)). KPB says its center serves residents from more than 30 cities. Members get 4 file boxes shredded free each month, and individual memberships start at $25 a year ([Join KPB](https://pearlandrecycles.com/join-kpb/)). KPB's event listing says non-members pay a $5 minimum or $0.30 a pound, whichever is higher ([event listing](https://events.yodel.today/pearland-tx/event/Keep-Pearland-Beautiful-/Paper-Shredding-Event/6a0fe2b72f1dea0f50240387)). Call (281) 489-2795 to confirm, and call ahead in bad weather, since outdoor events can be canceled.
+**Keep Pearland Beautiful** runs a shred event almost every month at the Stella Roberts Recycling Center, 5800 Magnolia Pkwy in Pearland, from 9 a.m. to 1 p.m. The December 5, 2026 date has passed. The next dates are **Saturday, January 9, 2027**, and February 13, 2027 ([KPB events calendar](https://pearlandrecycles.com/calendar/)). KPB says its center serves residents from more than 30 cities. Members get 4 file boxes shredded free each month, and individual memberships start at $25 a year ([Join KPB](https://pearlandrecycles.com/join-kpb/)). KPB's event listing says non-members pay a $5 minimum or $0.30 a pound, whichever is higher ([event listing](https://events.yodel.today/pearland-tx/event/Keep-Pearland-Beautiful-/Paper-Shredding-Event/6a0fe2b72f1dea0f50240387)). Call (281) 489-2795 to confirm, and call ahead in bad weather, since outdoor events can be canceled.
 
 **ECHOS**, a southwest Houston nonprofit, holds drive-up shred days at the Episcopal Church of the Epiphany, 9600 S Gessner Rd, from 9 a.m. to noon. The next one is **Saturday, February 6, 2027**, then May 1 and November 13, 2027. ECHOS asks for a minimum $15 donation for up to 5 boxes, and businesses are welcome too ([ECHOS Shred Days](https://echoshouston.org/shred-days/)).
 
@@ -93,4 +93,4 @@ Free events usually cap the number of boxes per car, run for just a few hours, a
 
 Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading north? See [document shredding in Dallas-Fort Worth](/dallas-fort-worth-document-shredding/), [Oklahoma City](/oklahoma-city-ok-document-shredding/), [Tulsa](/tulsa-ok-document-shredding/), and [Kansas City](/kansas-city-document-shredding/). Heading to Central Texas? See [document shredding in Austin](/austin-document-shredding/) and [San Antonio](/san-antonio-document-shredding/).
 
-*Last checked November 23, 2026. Hours, prices, and event dates change. Please call before you go.*
+*Last checked December 10, 2026. Hours, prices, and event dates change. Please call before you go.*
