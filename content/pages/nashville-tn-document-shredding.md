@@ -94,6 +94,6 @@ Metro Nashville's "Recycle Right" guide says office paper, mail, and junk mail c
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west? See [document shredding in Memphis](/memphis-tn-document-shredding/) and [St. Louis](/st-louis-document-shredding/). Heading north? See [document shredding in Louisville, KY](/louisville-ky-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west? See [document shredding in Memphis](/memphis-tn-document-shredding/) and [St. Louis](/st-louis-document-shredding/). Heading north? See [document shredding in Louisville, KY](/louisville-ky-document-shredding/). Heading south? See [document shredding in Birmingham, AL](/birmingham-al-document-shredding/).
 
 *Last checked December 3, 2026. Hours, prices, and event dates change. Please call before you go.*
