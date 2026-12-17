@@ -75,6 +75,6 @@ If you shred at home, **don't put shreds in your New Orleans recycling cart**: t
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west? See [document shredding in Houston](/houston-document-shredding/). Heading northeast? See [document shredding in Birmingham, AL](/birmingham-al-document-shredding/). Heading north? See [document shredding in Memphis](/memphis-tn-document-shredding/) and [Little Rock, AR](/little-rock-ar-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading west? See [document shredding in Baton Rouge](/baton-rouge-la-document-shredding/) and [Houston](/houston-document-shredding/). Heading northeast? See [document shredding in Birmingham, AL](/birmingham-al-document-shredding/). Heading north? See [document shredding in Memphis](/memphis-tn-document-shredding/) and [Little Rock, AR](/little-rock-ar-document-shredding/).
 
 *Last checked December 15, 2026. Hours, prices, and event dates change. Please call before you go.*

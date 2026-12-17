@@ -89,6 +89,6 @@ The City of Little Rock's general FAQ says recyclables should go in the cart loo
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading east? See [document shredding in Memphis, TN](/memphis-tn-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading east? See [document shredding in Memphis, TN](/memphis-tn-document-shredding/). Heading south? See [document shredding in Baton Rouge, LA](/baton-rouge-la-document-shredding/).
 
 *Last checked December 10, 2026. Hours, prices, and event dates change. Please call before you go.*
