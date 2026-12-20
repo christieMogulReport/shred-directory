@@ -92,6 +92,6 @@ If you shred a small stack at home and want the paper recycled, do not bag it fo
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading southwest? See [document shredding in Atlanta, GA](/atlanta-ga-document-shredding/). Heading northwest? See [document shredding in Knoxville](/knoxville-tn-document-shredding/). Heading west? See [document shredding in Chattanooga](/chattanooga-tn-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading southwest? See [document shredding in Atlanta, GA](/atlanta-ga-document-shredding/). Heading northwest? See [document shredding in Knoxville](/knoxville-tn-document-shredding/). Heading west? See [document shredding in Chattanooga](/chattanooga-tn-document-shredding/). Heading northeast? See [document shredding in Raleigh-Durham, NC](/raleigh-durham-nc-document-shredding/).
 
 *Last checked December 18, 2026. Hours, prices, and event dates change. Please call before you go.*
