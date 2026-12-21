@@ -91,6 +91,6 @@ If you shred paper at home, don't put it in the recycling bin. The City of Ralei
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading southwest? See [document shredding in Charlotte, NC](/charlotte-nc-document-shredding/). Heading farther southwest? See [document shredding in Atlanta, GA](/atlanta-ga-document-shredding/). Heading west? See [document shredding in Knoxville, TN](/knoxville-tn-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading north? See [document shredding in Richmond, VA](/richmond-va-document-shredding/). Heading southwest? See [document shredding in Charlotte, NC](/charlotte-nc-document-shredding/). Heading farther southwest? See [document shredding in Atlanta, GA](/atlanta-ga-document-shredding/). Heading west? See [document shredding in Knoxville, TN](/knoxville-tn-document-shredding/).
 
 *Last checked December 19, 2026. Hours, prices, and event dates change. Please call before you go.*
