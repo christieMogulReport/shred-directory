@@ -76,6 +76,6 @@ If you shred paper at home, do not put it in your curbside recycling bin. The Ce
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading north? See [document shredding in Washington, DC](/washington-dc-document-shredding/). Heading south? See [document shredding in Raleigh-Durham, NC](/raleigh-durham-nc-document-shredding/) or [document shredding in Charlotte, NC](/charlotte-nc-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Heading north? See [document shredding in Washington, DC](/washington-dc-document-shredding/) or [document shredding in Baltimore, MD](/baltimore-md-document-shredding/). Heading south? See [document shredding in Raleigh-Durham, NC](/raleigh-durham-nc-document-shredding/) or [document shredding in Charlotte, NC](/charlotte-nc-document-shredding/).
 
 *Last checked December 20, 2026. Hours, prices, and event dates change. Please call before you go.*
