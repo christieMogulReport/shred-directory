@@ -96,6 +96,6 @@ If you shred paper at home, do not put it in your curbside recycling bin in Balt
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading south? See [document shredding in Washington, DC](/washington-dc-document-shredding/) or [document shredding in Richmond, VA](/richmond-va-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading north? See [document shredding in Philadelphia, PA](/philadelphia-pa-document-shredding/). Heading south? See [document shredding in Washington, DC](/washington-dc-document-shredding/) or [document shredding in Richmond, VA](/richmond-va-document-shredding/).
 
 *Last checked December 22, 2026. Hours, prices, and event dates change. Please call before you go.*
