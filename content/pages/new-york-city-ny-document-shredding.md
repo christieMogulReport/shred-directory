@@ -120,6 +120,6 @@ DSNY's mixed paper and cardboard guidance lists papers you can recycle, such as 
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading south? See [document shredding in Philadelphia, PA](/philadelphia-pa-document-shredding/) or [document shredding in Baltimore, MD](/baltimore-md-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading north? See [document shredding in Boston, MA](/boston-ma-document-shredding/). Heading south? See [document shredding in Philadelphia, PA](/philadelphia-pa-document-shredding/) or [document shredding in Baltimore, MD](/baltimore-md-document-shredding/).
 
 *Last checked December 24, 2026. Hours, prices, and event dates change. Please call before you go.*
