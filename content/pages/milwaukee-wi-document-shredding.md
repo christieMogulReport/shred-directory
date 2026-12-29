@@ -85,6 +85,6 @@ If you shred paper at home, the City of Milwaukee's Curbside Recycling Guide lis
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading south? See [document shredding in Chicago, IL](/chicago-il-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Heading south? See [document shredding in Chicago, IL](/chicago-il-document-shredding/). Heading northwest? See [document shredding in Minneapolis-St. Paul, MN](/minneapolis-st-paul-mn-document-shredding/).
 
 *Last checked December 27, 2026. Hours, prices, and event dates change. Please call before you go.*
