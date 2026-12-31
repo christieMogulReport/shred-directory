@@ -70,6 +70,6 @@ Already shredded paper at home? The City of Detroit's **Recycle Here!** drop-off
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Elsewhere in the Midwest? See [document shredding in Chicago, IL](/chicago-il-document-shredding/) or [document shredding in Columbus, OH](/columbus-oh-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Comparing store prices? See [shredding prices at The UPS Store, FedEx Office, Staples, and Office Depot](/shredding-cost-ups-fedex-staples-office-depot/). Clearing out a loved one's papers? See [shredding documents after a death](/shredding-documents-after-a-death/). Elsewhere in the Midwest? See [document shredding in Chicago, IL](/chicago-il-document-shredding/) or [document shredding in Columbus, OH](/columbus-oh-document-shredding/). Heading east? See [document shredding in Cleveland, OH](/cleveland-oh-document-shredding/).
 
 *Last checked December 29, 2026. Hours, prices, and event dates change. Please call before you go.*
