@@ -70,6 +70,6 @@ The City and County of Denver lists **shredded paper as not accepted** in the pu
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading east? See [document shredding in Omaha, NE](/omaha-ne-document-shredding/), [Kansas City](/kansas-city-document-shredding/), and [Wichita, KS](/wichita-ks-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Heading east? See [document shredding in Omaha, NE](/omaha-ne-document-shredding/), [Kansas City](/kansas-city-document-shredding/), and [Wichita, KS](/wichita-ks-document-shredding/). Heading southwest? See [document shredding in Phoenix, AZ](/phoenix-az-document-shredding/).
 
 *Last checked November 28, 2026. Hours, prices, and event dates change. Please call before you go.*

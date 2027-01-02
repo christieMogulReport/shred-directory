@@ -78,6 +78,6 @@ Free events usually cap the number of boxes per car, run for just a few hours, a
 
 ## Before you shred
 
-Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Elsewhere in Texas, see [document shredding in Austin](/austin-document-shredding/), [Houston](/houston-document-shredding/), and [Dallas-Fort Worth](/dallas-fort-worth-document-shredding/).
+Read [what to shred and how long to keep records](/what-to-shred-and-how-long-to-keep-records/) and [how to shred documents for free](/how-to-shred-documents-for-free/). Elsewhere in Texas, see [document shredding in Austin](/austin-document-shredding/), [Houston](/houston-document-shredding/), and [Dallas-Fort Worth](/dallas-fort-worth-document-shredding/). Heading west to Arizona? See [document shredding in Phoenix, AZ](/phoenix-az-document-shredding/).
 
 *Last checked November 26, 2026. Hours, prices, and event dates change. Please call before you go.*
